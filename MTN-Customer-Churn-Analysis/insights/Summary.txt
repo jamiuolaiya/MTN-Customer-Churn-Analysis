@@ -1,0 +1,15 @@
+SUMMARY
+
+This is MTN Customer Churn Analysis for the first Quarter of 2025, that's January, February and Match.
+
+The MTN Customer Churn Analysis dashboards provide insights into customer behavior, churn patterns, revenue distribution, and satisfaction levels.
+
+MTN recorded a total revenue of ₦199M, 496 total customers, and 974 total orders with an average customer tenure of 31 months and average satisfaction rate of 2.95/5.
+
+Top-performing states include Plateau, Ekiti, and Yobe, while the highest revenue customers are Chinedu Brown, Halima Martin and Amina Johns. Revenue peaked in February, then declined in March.
+
+Mobile SIM Cards are the most used devices and also account for the highest churn rate. Main churn reasons include high call tariffs, poor network, and better offers from competitors.
+
+Customer reviews show moderate satisfaction, most rated service as Good, Fair, or Very Good, indicating room for improvement in pricing, data plans, and customer support.
+
+Overall, MTN can reduce churn by improving service quality, data affordability, and customer experience.
